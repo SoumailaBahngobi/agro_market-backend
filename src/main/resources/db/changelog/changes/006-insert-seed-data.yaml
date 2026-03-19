@@ -1,0 +1,175 @@
+databaseChangeLog:
+  - changeSet:
+      id: 006-insert-seed-data
+      author: agromarket
+      comment: "Admin + 16 produits vivriers"
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column: { name: name,     value: "Administrateur" }
+              - column: { name: email,    value: "admin@agromarket.bj" }
+              - column: { name: password, value: "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy" }
+              - column: { name: role,     value: "ADMIN" }
+              - column: { name: phone,    value: "+22961000000" }
+              - column: { name: address,  value: "Cotonou, Bénin" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Maïs blanc local" }
+              - column: { name: description, value: "Maïs séché, qualité premium, cultivé au Bénin" }
+              - column: { name: price, valueNumeric: 250 }
+              - column: { name: stock, valueNumeric: 500 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "CEREALES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Riz local étuvé" }
+              - column: { name: description, value: "Riz étuvé grain long, production locale" }
+              - column: { name: price, valueNumeric: 450 }
+              - column: { name: stock, valueNumeric: 300 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "CEREALES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Mil rouge" }
+              - column: { name: description, value: "Mil rouge traditionnel, idéal pour bouillie" }
+              - column: { name: price, valueNumeric: 200 }
+              - column: { name: stock, valueNumeric: 400 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "CEREALES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1605459202566-21182b8b9e5c?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Sorgho blanc" }
+              - column: { name: description, value: "Sorgho décortiqué, riche en fibres" }
+              - column: { name: price, valueNumeric: 180 }
+              - column: { name: stock, valueNumeric: 350 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "CEREALES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Igname Florido" }
+              - column: { name: description, value: "Igname variété Florido, calibre moyen, chair ferme" }
+              - column: { name: price, valueNumeric: 800 }
+              - column: { name: stock, valueNumeric: 200 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "TUBERCULES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Manioc doux" }
+              - column: { name: description, value: "Manioc doux frais, récolte hebdomadaire" }
+              - column: { name: price, valueNumeric: 150 }
+              - column: { name: stock, valueNumeric: 600 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "TUBERCULES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Patate douce orange" }
+              - column: { name: description, value: "Patate douce riche en bêta-carotène" }
+              - column: { name: price, valueNumeric: 300 }
+              - column: { name: stock, valueNumeric: 250 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "TUBERCULES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1596097635121-14b38c5d7a27?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Taro (Macabo)" }
+              - column: { name: description, value: "Taro frais, idéal en ragoût ou pilé" }
+              - column: { name: price, valueNumeric: 350 }
+              - column: { name: stock, valueNumeric: 180 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "TUBERCULES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Tomate fraîche" }
+              - column: { name: description, value: "Tomates rondes fermes, cultivées localement" }
+              - column: { name: price, valueNumeric: 400 }
+              - column: { name: stock, valueNumeric: 150 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "LEGUMES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1546470427-e26264be0b0f?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Piment rouge fort" }
+              - column: { name: description, value: "Piment frais très fort, séché ou frais" }
+              - column: { name: price, valueNumeric: 600 }
+              - column: { name: stock, valueNumeric: 100 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "LEGUMES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Gombo frais" }
+              - column: { name: description, value: "Gombo bio, récolte du jour" }
+              - column: { name: price, valueNumeric: 500 }
+              - column: { name: stock, valueNumeric: 120 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "LEGUMES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1582284540020-8acbe03f4924?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Oignon violet" }
+              - column: { name: description, value: "Oignons violets de saveur douce, calibre A" }
+              - column: { name: price, valueNumeric: 350 }
+              - column: { name: stock, valueNumeric: 300 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "LEGUMES" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1508747703725-719777637510?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Banane plantain" }
+              - column: { name: description, value: "Plantain mûr, idéal à cuire ou frite" }
+              - column: { name: price, valueNumeric: 200 }
+              - column: { name: stock, valueNumeric: 400 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "FRUITS" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Mangue Kent" }
+              - column: { name: description, value: "Mangue Kent charnue, très sucrée, sans fils" }
+              - column: { name: price, valueNumeric: 300 }
+              - column: { name: stock, valueNumeric: 250 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "FRUITS" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1590005354167-6da97870c757?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Papaye mûre" }
+              - column: { name: description, value: "Papaye Solo mûre, riche en vitamines" }
+              - column: { name: price, valueNumeric: 250 }
+              - column: { name: stock, valueNumeric: 200 }
+              - column: { name: unit, value: "kg" }
+              - column: { name: category, value: "FRUITS" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400" }
+        - insert:
+            tableName: products
+            columns:
+              - column: { name: name, value: "Ananas Pain de sucre" }
+              - column: { name: description, value: "Ananas très sucré, faible acidité" }
+              - column: { name: price, valueNumeric: 500 }
+              - column: { name: stock, valueNumeric: 180 }
+              - column: { name: unit, value: "pièce" }
+              - column: { name: category, value: "FRUITS" }
+              - column: { name: image_url, value: "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=400" }

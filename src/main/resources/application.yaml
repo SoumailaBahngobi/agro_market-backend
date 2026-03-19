@@ -1,0 +1,55 @@
+spring:
+  application:
+    name: agroMarket
+
+  # ── DataSource ─────────────────────────────────────────
+  datasource:
+    url: jdbc:postgresql://localhost:5432/agromarket
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+
+  # ── JPA ────────────────────────────────────────────────
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  # ── Liquibase ──────────────────────────────────────────
+  liquibase:
+    change-log: classpath:db/changelog/changelog.xml
+    enabled: true
+
+  # ── Docker Compose ─────────────────────────────────────
+  docker:
+    compose:
+      enabled: false
+
+# ── Port ───────────────────────────────────────────────
+server:
+  port: 8081
+
+# ── JWT ────────────────────────────────────────────────
+jwt:
+  secret: agromarket_super_secret_key_minimum_32_chars_2024
+  expiration: 86400000
+
+# ── KKiaPay ───────────────────────────────────────────
+kkiapay:
+  private-key: tpk_3011c9e2170a11f1b6a0874a5fa1f25d
+  verify-url: https://api-sandbox.kkiapay.me/api/v1/transactions/
+
+# ── CORS ──────────────────────────────────────────────
+app:
+  cors:
+    allowed-origins: http://localhost:3000
+
+# ── Logging ───────────────────────────────────────────
+logging:
+  level:
+    com.bios.agroMarket: DEBUG
+    org.springframework.security: INFO
